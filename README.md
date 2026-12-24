@@ -13,9 +13,9 @@ Project | Focus
 [skills-integrate-mcp-with-copilot](https://github.com/oops-ai/skills-integrate-mcp-with-copilot) | Connect an MCP server to GitHub Copilot
 
 
-[![Ask Sriya AI](assets/ask.svg)](https://oops-ai.github.io/oops-ai/#ask)
+[![Ask Sriya AI](assets/ask.svg)](https://oops-ai.github.io/oops-ai/#ask) [![Pitch an idea](assets/pitch.svg)](https://oops-ai.github.io/oops-ai/#pitch)
 
-Ask about my projects, skills, or open-source work.
+Ask about my projects, skills, or open-source work, or pitch something we could build together.
 
 ![Spotify listening snapshot](assets/spotify.svg)
 
