@@ -6,11 +6,11 @@
 
 Project | Focus
 --- | ---
+[quantum-earth](https://github.com/oops-ai/quantum-earth) | TypeScript
 [Thaw](https://github.com/oops-ai/Thaw) | macOS menu bar manager
 [gitmind](https://github.com/oops-ai/gitmind) | Semantic search for commit history
 [generative-ai](https://github.com/oops-ai/generative-ai) | Generative AI lessons
 [sqlpilot](https://github.com/oops-ai/sqlpilot) | Query PostgreSQL in plain English
-[skills-integrate-mcp-with-copilot](https://github.com/oops-ai/skills-integrate-mcp-with-copilot) | Connect an MCP server to GitHub Copilot
 
 
 [![Ask Sriya AI](assets/ask.svg)](https://oops-ai.github.io/oops-ai/#ask) [![Pitch an idea](assets/pitch.svg)](https://oops-ai.github.io/oops-ai/#pitch)
