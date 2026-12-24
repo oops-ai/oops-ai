@@ -1,149 +1,38 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,25:1C1C2E,50:4A3F6B,75:1C1C2E,100:0D0D0D&height=250&section=header&text=SRIYA%20CHOWDARY&fontSize=50&fontColor=E0D0FF&animation=twinkling&fontAlignY=32&desc=AI%2FML%20Enthusiast%20%7C%20Python%20Developer%20%7C%20Agent%20Builder&descSize=20&descColor=9B8EC4&descAlignY=55" width="100%" />
+![Sriya Chowdary · Software Engineer × AI Engineer · 2 merged pull requests in public repositories outside @oops-ai](assets/profile.svg)
 
-<div align="center">
+<img src="https://komarev.com/ghpvc/?username=oops-ai&amp;style=pixel" alt="" width="1" height="1">
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=22&duration=3000&pause=800&color=9B8EC4&center=true&vCenter=true&repeat=true&width=650&height=50&lines=%E2%96%B2+Building+intelligent+systems...;%E2%96%B2+Training+models.+Crafting+agents.;%E2%96%B2+Turning+data+into+magic." alt="Typing SVG" /></a>
+## Latest projects
 
-<br/>
-<br/>
-
-<img src="https://img.shields.io/badge/FOCUS-AI%2FML-E0D0FF?style=for-the-badge&logo=brain&logoColor=0D0D0D&labelColor=1C1C2E" />
-<img src="https://img.shields.io/badge/BUILDS-AGENTS-B8FFD4?style=for-the-badge&logo=probot&logoColor=0D0D0D&labelColor=1C1C2E" />
-<img src="https://img.shields.io/badge/CODES%20IN-PYTHON-B8D4FF?style=for-the-badge&logo=python&logoColor=0D0D0D&labelColor=1C1C2E" />
-
-<br/>
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=oops-ai&style=for-the-badge&color=4A3F6B&labelColor=1C1C2E&label=PROFILE+VIEWS" />
-<a href="https://github.com/oops-ai?tab=followers"><img src="https://img.shields.io/github/followers/oops-ai?style=for-the-badge&color=4A3F6B&labelColor=1C1C2E&logo=github&label=FOLLOWERS" /></a>
-
-</div>
-
-<br/>
-
-<div align="center">
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">🕯️ About Me</h3>
-
-<div align="center">
-
-**I don't just write code — I teach machines to learn from it.**
-
-I'm Sriya, an AI/ML enthusiast who's obsessed with building systems that can think, learn, and adapt. From training neural networks to experimenting with agentic workflows — I'm always on a mission.
-
-*"The best way to predict the future is to build it."*
-
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-<h3 align="center">🔮 What I'm Up To</h3>
-
-🌙 &nbsp; Training deep learning models & experimenting with agents
-
-⚗️ &nbsp; Building ML pipelines — from raw data to deployment
-
-🌑 &nbsp; Exploring how LLMs reason, plan & use tools
-
-🤖 &nbsp; Building autonomous AI agents
-
-🗡️ &nbsp; Turning messy data into intelligent decisions
-
-🖤 &nbsp; Learning something new every single day
-
-</td>
-</tr>
-</table>
-</div>
-
-<br/>
-
-<h2 align="center">⛓️ Tech Arsenal</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn,opencv&theme=dark" />
-<br/>
-<img src="https://skillicons.dev/icons?i=js,html,css,git,github,vscode,linux,anaconda&theme=dark" />
-
-<br/>
-<br/>
-
-![Pandas](https://img.shields.io/badge/Pandas-E0D0FF?style=for-the-badge&logo=pandas&logoColor=0D0D0D&labelColor=1C1C2E)
-![NumPy](https://img.shields.io/badge/NumPy-E0D0FF?style=for-the-badge&logo=numpy&logoColor=0D0D0D&labelColor=1C1C2E)
-![Jupyter](https://img.shields.io/badge/Jupyter-E0D0FF?style=for-the-badge&logo=jupyter&logoColor=0D0D0D&labelColor=1C1C2E)
-![Colab](https://img.shields.io/badge/Colab-E0D0FF?style=for-the-badge&logo=google-colab&logoColor=0D0D0D&labelColor=1C1C2E)
-![Kaggle](https://img.shields.io/badge/Kaggle-E0D0FF?style=for-the-badge&logo=kaggle&logoColor=0D0D0D&labelColor=1C1C2E)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-E0D0FF?style=for-the-badge&logo=plotly&logoColor=0D0D0D&labelColor=1C1C2E)
-
-</div>
-
-<br/>
-
-<h2 align="center">🕯️ GitHub Stats</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats-sigma-five.vercel.app/api?username=oops-ai&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=E0D0FF&icon_color=9B8EC4&text_color=AAAAAA&ring_color=4A3F6B&include_all_commits=true" alt="Stats" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=oops-ai&hide_border=true&background=0D0D0D&ring=4A3F6B&fire=E0D0FF&currStreakLabel=9B8EC4&sideLabels=AAAAAA&dates=444444&currStreakNum=E0D0FF&sideNums=AAAAAA" alt="Streak" />
-
-<br/>
-
-<img width="35%" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=oops-ai&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=E0D0FF&text_color=AAAAAA" alt="Languages" />
-
-</div>
-
-<br/>
+Project | Focus
+--- | ---
+[Thaw](https://github.com/oops-ai/Thaw) | macOS menu bar manager
+[gitmind](https://github.com/oops-ai/gitmind) | Semantic search for commit history
+[generative-ai](https://github.com/oops-ai/generative-ai) | Generative AI lessons
+[sqlpilot](https://github.com/oops-ai/sqlpilot) | Query PostgreSQL in plain English
+[skills-integrate-mcp-with-copilot](https://github.com/oops-ai/skills-integrate-mcp-with-copilot) | Connect an MCP server to GitHub Copilot
 
 
-<h2 align="center">📈 Contributions</h2>
+## Ask Sriya AI
 
-<div align="center">
+[Download the interactive profile](index.html) to ask Sriya about her work or draft a project idea. Open the downloaded HTML file in a browser.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=oops-ai&bg_color=0D0D0D&color=9B8EC4&line=E0D0FF&point=FFFFFF&area=true&area_color=4A3F6B30&hide_border=true" width="97%" />
+![Spotify listening snapshot](assets/spotify.svg)
 
-</div>
+## Open source
 
-<br/>
+**[2 merged pull requests in public repositories outside @oops-ai](https://github.com/pulls?q=is%3Apr%20author%3Aoops-ai%20is%3Amerged%20-user%3Aoops-ai%20is%3Apublic)**
 
-<div align="center">
+[thaw-app/Thaw #1838](https://github.com/thaw-app/Thaw/pull/1838) · [chanakyavasantha/gitmind #2](https://github.com/chanakyavasantha/gitmind/pull/2)
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oops-ai/oops-ai/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oops-ai/oops-ai/output/github-snake.svg" />
-  <img alt="snake animation" src="https://raw.githubusercontent.com/oops-ai/oops-ai/output/github-snake.svg" />
-</picture>
 
-</div>
+## Tools of My Trade
 
-<br/>
+![A growing selection of tools — Python · JavaScript · TypeScript · React · Next.js · FastAPI · Ollama · Qwen · MCP · Pydantic · PostgreSQL · Git · GitHub Actions · pytest · SQLite · HTML5](assets/tools.svg)
 
-<div align="center">
+## Contribution activity
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" />
+**1,330 contributions in the last year**
 
-</div>
+![GitHub contribution calendar](assets/calendar.svg)
 
-<br/>
-
-<div align="center">
-
-<h2>🖤 Let's Connect</h2>
-
-<a href="mailto:sriyachowdary3434@gmail.com"><img src="https://img.shields.io/badge/Gmail-E0D0FF?style=for-the-badge&logo=gmail&logoColor=0D0D0D&labelColor=1C1C2E" /></a>
-<a href="https://linkedin.com/in/"><img src="https://img.shields.io/badge/LinkedIn-E0D0FF?style=for-the-badge&logo=linkedin&logoColor=0D0D0D&labelColor=1C1C2E" /></a>
-<a href="https://github.com/oops-ai"><img src="https://img.shields.io/badge/GitHub-E0D0FF?style=for-the-badge&logo=github&logoColor=0D0D0D&labelColor=1C1C2E" /></a>
-<a href="https://kaggle.com/"><img src="https://img.shields.io/badge/Kaggle-E0D0FF?style=for-the-badge&logo=kaggle&logoColor=0D0D0D&labelColor=1C1C2E" /></a>
-
-<br/>
-<br/>
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Cinzel&size=14&duration=4000&pause=2000&color=9B8EC4&center=true&vCenter=true&repeat=true&width=500&height=25&lines=%E2%AD%90+Star+a+repo+if+you+like+what+you+see;%F0%9F%A4%9D+Open+for+collabs%2C+internships+%26+cool+projects" alt="Footer" /></a>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,25:1C1C2E,50:4A3F6B,75:1C1C2E,100:0D0D0D&height=120&section=footer" width="100%" />

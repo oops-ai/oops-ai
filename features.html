@@ -1,0 +1,44 @@
+<style>
+button,input,textarea,.action{box-sizing:border-box;font:inherit;color:#efeaff;background:#211835;border:1px solid #544273;border-radius:12px;padding:12px 16px}
+button,.action{cursor:pointer;display:inline-block;margin:4px 4px 4px 0}button:hover,.action:hover{border-color:#bd96fa}button:focus-visible,input:focus,textarea:focus{outline:2px solid #80eed9}
+.primary{background:#cba9ff;color:#150c24;font-weight:650}input,textarea{width:100%;margin:6px 0 14px;background:#0a0812}textarea{font:15px/1.6 monospace;resize:vertical}label{display:block;color:#d4beee}
+#answer{border-left:3px solid #80eed9;padding:12px 16px;background:#19132a;line-height:1.7}
+#listen{display:flex;align-items:center;gap:22px}#disc{display:block;flex:none;width:72px;height:72px;border-radius:50%;background:radial-gradient(circle,#100d1c 5%,#92fadd 6% 21%,transparent 22%),repeating-radial-gradient(circle,#382655 0 2px,#150f22 3px 5px);border:2px solid #705196}#disc:after{content:"";display:block;width:7px;height:7px;background:#e0cbff;border-radius:50%;margin:10px auto}
+@media(prefers-reduced-motion:no-preference){.live #disc{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+#listen p{margin:4px 0}#listen div{display:block}details summary{cursor:pointer;color:#dac7ff;padding:14px 0}#pitch,#ask{scroll-margin-top:12px}
+</style>
+<section><img src="SPOTIFY_SNAPSHOT" alt="Spotify listening snapshot"></section>
+<section id="ask"><small>02 / ASK SRIYA AI</small><h2>What are you curious about?</h2>
+<p>Search Sriya’s public profile and projects. Questions stay in this browser.</p>
+<form id="question"><label for="query">Your question</label><input required maxlength="280" id="query" placeholder="What has Sriya built?"><button class="primary">Ask ↗</button></form>
+<p id="answer" aria-live="polite">Try asking about a project, a contribution, or how to collaborate.</p></section>
+<section id="pitch"><small>06 / PROJECT IDEAS</small><h2>What should we build?</h2>
+<form id="idea"><label>Project title<input required maxlength="100" id="subject" placeholder="A tool for…"></label>
+<label>Idea.md<textarea required rows="7" maxlength="1200" id="bodyText" placeholder="Who would use it?&#10;What problem would it solve?&#10;What would you like to build together?"></textarea></label>
+<button class="primary">Open email draft ↗</button><button type="button" id="copy">Copy idea</button>
+<p id="notice" role="status">Your email app opens a draft to sriyachowdary3434@gmail.com. You choose when to send.</p></form></section>
+<script>
+const by=id=>document.getElementById(id)
+const facts=[
+['who sriya background engineer introduction bio','Sriya Chowdary is a software and AI engineer who builds Python tools and AI agents.','#ask'],
+['project projects portfolio built work building latest','Explore the five newest public repositories above. SQLPilot is Sriya’s chat interface for PostgreSQL.','#projects'],
+['sqlpilot sql database postgres postgresql query','SQLPilot turns plain-English questions into PostgreSQL queries. You can inspect the SQL behind each result.','https://github.com/oops-ai/sqlpilot'],
+['gitmind git semantic commit history search','Sriya contributed local semantic search for commit history to gitmind.','https://github.com/chanakyavasantha/gitmind/pull/2'],
+['thaw macos menu bar','Sriya contributed a fix for counting restores when the menu bar manager is unavailable.','https://github.com/thaw-app/Thaw/pull/1838'],
+['open source contributions contributed prs pull requests merged','PUBLIC_COUNT merged pull requests in external public repositories. See the open source section for links.','#oss'],
+['skills languages tech stack technologies python javascript mcp','Sriya builds AI tools with Python and FastAPI. SQLPilot uses Qwen2.5-Coder through Ollama and exposes database tools via MCP. Her gitmind contribution uses local embeddings and SQLite for semantic search.','#stack'],
+['email contact collaborate idea ideas reach hire mail','Use the project editor to draft an email to Sriya.','#pitch']]
+const tokens=s=>new Set(s.toLowerCase().match(/[a-z]+/g)||[])
+const docs=facts.map(f=>tokens(f[0]))
+function ask(q){
+ const words=tokens(q);if(words.size>1)words.delete('sriya')
+ const ranked=docs.map((d,i)=>[i,[...words].reduce((s,w)=>s+(d.has(w)?Math.log(1+docs.length/docs.filter(x=>x.has(w)).length):0),0)/Math.sqrt(d.size)]).sort((a,b)=>b[1]-a[1])
+ const box=by('answer');if(!ranked[0][1]){box.textContent='I couldn’t find that in Sriya’s public profile. Try a project name or send her a question below.';return}
+ const [,text,url]=facts[ranked[0][0]];box.textContent=text+' ';if(url==='#ask')return
+ const a=document.createElement('a');a.href=url;a.textContent='Explore ↗';box.append(a)
+}
+by('question').onsubmit=e=>{e.preventDefault();ask(by('query').value)}
+function draft(){return 'mailto:sriyachowdary3434@gmail.com?subject='+encodeURIComponent('Project idea: '+by('subject').value)+'&body='+encodeURIComponent(by('bodyText').value)}
+by('idea').onsubmit=e=>{e.preventDefault();location.href=draft()}
+by('copy').onclick=async()=>{try{await navigator.clipboard.writeText(by('subject').value+'\n\n'+by('bodyText').value);by('notice').textContent='Idea copied.'}catch{by('bodyText').select();by('notice').textContent='Copy the selected text with Ctrl+C or ⌘C.'}}
+</script>
