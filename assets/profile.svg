@@ -41,6 +41,6 @@ circle[r="4"]{animation:pulse 3s ease-in-out infinite}
 <path d="M50 540H1150" stroke="#493957"/><rect id="shine" x="0" y="539" width="180" height="2" fill="url(#light)"/>
 <g transform="translate(50 587)"><text fill="#bba8d6" letter-spacing="3" font-size="14">PUBLIC REPOS</text><circle cx="177" cy="-6" r="4" fill="#bd80ff"/><text y="48" font-size="34" font-weight="bold">6</text></g>
 <g transform="translate(285 587)"><text fill="#bba8d6" letter-spacing="3" font-size="14">OPEN SOURCE CONTRIBUTIONS</text><circle cx="320" cy="-6" r="4" fill="#bd80ff"/><text y="48" font-size="34" font-weight="bold">2</text></g>
-<g transform="translate(663 587)"><text fill="#bba8d6" letter-spacing="3" font-size="14">PROFILE VIEWS</text><circle cx="208" cy="-6" r="4" fill="#bd80ff"/><text y="48" font-size="34" font-weight="bold">123</text></g>
+<g transform="translate(663 587)"><text fill="#bba8d6" letter-spacing="3" font-size="14">PROFILE VIEWS</text><circle cx="208" cy="-6" r="4" fill="#bd80ff"/><text y="48" font-size="34" font-weight="bold">137</text></g>
 <g transform="translate(930 587)"><text fill="#bba8d6" letter-spacing="3" font-size="14">FOLLOWERS</text><circle cx="222" cy="-6" r="4" fill="#bd80ff"/><text y="48" font-size="34" font-weight="bold">4</text></g>
 <g transform="translate(870 622)" stroke="#c698ff" fill="none" stroke-width="2"><path d="M-18 0 Q0 -21 18 0 Q0 21 -18 0Z"/><circle class="iris" r="5" fill="#88ffe2" stroke="none"/></g></svg>
