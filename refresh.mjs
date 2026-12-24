@@ -41,9 +41,9 @@ Project | Focus
 ${rows.map(([n,u,d])=>'['+n+']('+u+') | '+d).join('\n')}
 
 
-## Ask Sriya AI
+[![Ask Sriya AI](assets/ask.svg)](https://oops-ai.github.io/oops-ai/#ask)
 
-[Download Ask Sriya AI](https://github.com/oops-ai/oops-ai/raw/refs/heads/main/index.html) and open the HTML file in your browser to ask about my projects or draft a project idea.
+Ask about my projects, skills, or open-source work.
 
 ![Spotify listening snapshot](assets/spotify.svg)
 
