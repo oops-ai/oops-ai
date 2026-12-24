@@ -29,3 +29,5 @@ Ask about my projects, skills, or open-source work.
 ## Tools of My Trade
 
 ![A growing selection of tools — Python · JavaScript · TypeScript · React · Next.js · FastAPI · Ollama · Qwen · MCP · Pydantic · PostgreSQL · Git · GitHub Actions · pytest · SQLite · HTML5](assets/tools.svg)
+
+![git add . · git commit -m "Still becoming." · git push origin future · ✓ See you in the next commit](assets/footer.svg)

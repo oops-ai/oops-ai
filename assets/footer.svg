@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="Courier New,monospace" fill="#f3eeff">
+<defs><style>
+@keyframes t0{0%,2%{transform:scaleX(0);animation-timing-function:steps(11)}8%,96%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+@keyframes t1{0%,12%{transform:scaleX(0);animation-timing-function:steps(33)}30%,96%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+@keyframes t2{0%,34%{transform:scaleX(0);animation-timing-function:steps(24)}50%,96%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+@keyframes t3{0%,58%{transform:scaleX(0);animation-timing-function:steps(28)}60%,96%{transform:scaleX(1)}97%,100%{transform:scaleX(0)}}
+@keyframes show{0%,60%{opacity:0}61%,96%{opacity:1}97%,100%{opacity:0}}
+@keyframes blink{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.m0{animation:t0 14s infinite both;transform-origin:50px 0}
+.m1{animation:t1 14s infinite both;transform-origin:50px 0}
+.m2{animation:t2 14s infinite both;transform-origin:50px 0}
+.m3{animation:t3 14s infinite both;transform-origin:50px 0}
+.end{animation:show 14s infinite both}.cursor{animation:blink 1s step-end infinite}
+}</style>
+<clipPath id="c0"><rect class="m0" x="50" y="82" width="162.4" height="38"/></clipPath>
+<clipPath id="c1"><rect class="m1" x="50" y="122" width="479.2" height="38"/></clipPath>
+<clipPath id="c2"><rect class="m2" x="50" y="162" width="349.6" height="38"/></clipPath>
+<clipPath id="c3"><rect class="m3" x="50" y="218" width="407.2" height="38"/></clipPath>
+<pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M0 38V0H38" fill="none" stroke="#241b36"/></pattern>
+<radialGradient id="bg" cx="78%" cy="45%" r="49%"><stop stop-color="#362058"/><stop offset="1" stop-color="#0c0a16"/></radialGradient></defs>
+<rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/>
+<g font-size="16" fill="#b6a6d1"><text x="50" y="50" letter-spacing="4">OOPS-AI / SIGNING OFF</text><text x="1150" y="50" text-anchor="end">@oops-ai</text></g>
+<g font-size="24" xml:space="preserve">
+<text x="50" y="108" textLength="158.4" clip-path="url(#c0)"><tspan fill="#97ffe6">$</tspan> git add .</text>
+<text x="50" y="148" textLength="475.2" clip-path="url(#c1)"><tspan fill="#97ffe6">$</tspan> git commit -m "Still becoming."</text>
+<text x="50" y="188" textLength="345.6" clip-path="url(#c2)"><tspan fill="#97ffe6">$</tspan> git push origin future</text>
+<text x="50" y="244" textLength="403.2" clip-path="url(#c3)" fill="#d6b0ff" font-weight="bold"><tspan fill="#97ffe6">✓</tspan> See you in the next commit</text>
+<g class="end"><rect class="cursor" x="457.2" y="246" width="14" height="3" fill="#d6b0ff"/></g>
+</g></svg>

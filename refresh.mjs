@@ -61,8 +61,9 @@ writeFileSync('README.md',md)
  const template=read('layout.html').replace('src=""','src="data:image/svg+xml;base64,'+Buffer.from(svg).toString('base64')+'"')
  writeFileSync('index.html',template+`<style>article{display:grid;grid-template-columns:40% 60%;border-bottom:1px solid #30283d;padding:16px 0;align-items:center;overflow-wrap:anywhere}span{color:#c3b8d2}b{font:14px monospace;text-align:right;color:#bf96ff}@media(max-width:640px){article{display:block}span,b{display:block;text-align:left}}</style><section><small>01 / LATEST PROJECTS</small>${rows.map(r=>'<article>'+link(r)+'<span>'+r[2]+'</span></article>').join('')}</section><section><small>03 / OPEN SOURCE</small><h2>${label}</h2>${merged.map(link).join(' · ')}</section>`)
 }
+const footerAlt='git add . · git commit -m "Still becoming." · git push origin future · ✓ See you in the next commit'
 const toolsAlt='A growing selection of tools — Python · JavaScript · TypeScript · React · Next.js · FastAPI · Ollama · Qwen · MCP · Pydantic · PostgreSQL · Git · GitHub Actions · pytest · SQLite · HTML5'
-writeFileSync('README.md',md+'\n## Tools of My Trade\n\n!['+toolsAlt+'](assets/tools.svg)\n')
+writeFileSync('README.md',md+'\n## Tools of My Trade\n\n!['+toolsAlt+'](assets/tools.svg)\n\n!['+footerAlt+'](assets/footer.svg)\n')
 writeFileSync('index.html',read('index.html')+'<section id="stack"><small>04 / Tools of My Trade</small><img style="margin-top:18px" alt="'+toolsAlt+'" src="data:image/svg+xml;base64,'+Buffer.from(read("assets/tools.svg")).toString("base64")+'"></section>')
 
 const page=read('index.html').replace('<section><small>01','<section id="projects"><small>01').replace('<section><small>03 / OPEN','<section id="oss"><small>03 / OPEN')
