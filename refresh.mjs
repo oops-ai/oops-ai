@@ -70,6 +70,6 @@ const page=read('index.html').replace('<section><small>01','<section id="project
 const features=read('features.html').replace('SPOTIFY_SNAPSHOT','data:image/svg+xml;base64,'+Buffer.from(read('assets/spotify.svg')).toString('base64')).replace('PUBLIC_COUNT',String(prs.total_count))
 const cut=features.indexOf('<section id="ask"')
 const end=features.indexOf('<section id="pitch"')
-const full=page.replace('<section id="oss">',features.slice(cut,end)+features.slice(0,cut)+'<section id="oss">')+features.slice(end)
+const full=page.replace('<section id="oss">',features.slice(cut,end)+features.slice(0,cut)+'<section id="oss">')+features.slice(end)+'<footer style="margin:24px 0"><img alt="Still becoming. See you in the next commit." src="data:image/svg+xml;base64,'+Buffer.from(read('assets/footer.svg')).toString('base64')+'"></footer>'
 writeFileSync('index.html',full)
 if(process.argv.includes('--preview'))writeFileSync('../Preview.html',full)
