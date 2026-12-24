@@ -30,7 +30,7 @@ const svg=previous.replace(/(letter-spacing="3" font-size="14">)[^<]+(<\/text><c
 if(i!==4)throw Error('Invalid stats')
 const links=merged.map(([n,u])=>'['+n+']('+u+')').join(' · ')
 const label=prs.total_count+' merged pull requests in public repositories outside @oops-ai'
-const md=`![Sriya Chowdary · Software Engineer × AI Engineer · ${label}](assets/profile.svg)
+const md=`![Sriya Chava · Software Engineer × AI Engineer · ${label}](assets/profile.svg)
 
 <img src="${views}&amp;style=pixel" alt="" width="1" height="1">
 

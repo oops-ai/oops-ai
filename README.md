@@ -1,4 +1,4 @@
-![Sriya Chowdary · Software Engineer × AI Engineer · 2 merged pull requests in public repositories outside @oops-ai](assets/profile.svg)
+![Sriya Chava · Software Engineer × AI Engineer · 2 merged pull requests in public repositories outside @oops-ai](assets/profile.svg)
 
 <img src="https://komarev.com/ghpvc/?username=oops-ai&amp;style=pixel" alt="" width="1" height="1">
 
