@@ -15,7 +15,7 @@ Project | Focus
 
 ## Ask Sriya AI
 
-[Download the interactive profile](index.html) to ask Sriya about her work or draft a project idea. Open the downloaded HTML file in a browser.
+[Download Ask Sriya AI](https://github.com/oops-ai/oops-ai/raw/refs/heads/main/index.html) and open the HTML file in your browser to ask about my projects or draft a project idea.
 
 ![Spotify listening snapshot](assets/spotify.svg)
 
@@ -29,10 +29,3 @@ Project | Focus
 ## Tools of My Trade
 
 ![A growing selection of tools — Python · JavaScript · TypeScript · React · Next.js · FastAPI · Ollama · Qwen · MCP · Pydantic · PostgreSQL · Git · GitHub Actions · pytest · SQLite · HTML5](assets/tools.svg)
-
-## Contribution activity
-
-**1,331 contributions in the last year**
-
-![GitHub contribution calendar](assets/calendar.svg)
-

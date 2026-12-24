@@ -43,7 +43,7 @@ ${rows.map(([n,u,d])=>'['+n+']('+u+') | '+d).join('\n')}
 
 ## Ask Sriya AI
 
-[Download the interactive profile](index.html) to ask Sriya about her work or draft a project idea. Open the downloaded HTML file in a browser.
+[Download Ask Sriya AI](https://github.com/oops-ai/oops-ai/raw/refs/heads/main/index.html) and open the HTML file in your browser to ask about my projects or draft a project idea.
 
 ![Spotify listening snapshot](assets/spotify.svg)
 
@@ -61,20 +61,9 @@ writeFileSync('README.md',md)
  const template=read('layout.html').replace('src=""','src="data:image/svg+xml;base64,'+Buffer.from(svg).toString('base64')+'"')
  writeFileSync('index.html',template+`<style>article{display:grid;grid-template-columns:40% 60%;border-bottom:1px solid #30283d;padding:16px 0;align-items:center;overflow-wrap:anywhere}span{color:#c3b8d2}b{font:14px monospace;text-align:right;color:#bf96ff}@media(max-width:640px){article{display:block}span,b{display:block;text-align:left}}</style><section><small>01 / LATEST PROJECTS</small>${rows.map(r=>'<article>'+link(r)+'<span>'+r[2]+'</span></article>').join('')}</section><section><small>03 / OPEN SOURCE</small><h2>${label}</h2>${merged.map(link).join(' · ')}</section>`)
 }
-// Keep the last successful calendar if GitHub changes its calendar markup.
-let summary="GitHub contributions"
-try {
- const activity=get('https://github.com/users/oops-ai/contributions')
- const days=[...activity.matchAll(/component-(\d+)-(\d+)" data-level="([0-4])"/g)]
- if(days.length<360)throw Error('Calendar unavailable')
- const total=activity.match(/([0-9,]+)\s+contributions?\s+in the last year/)
- if(total)summary=total[1]+' contributions in the last year'
- const grid=days.map(([,y,x,v])=>'<rect rx="3" x="'+x*20+'" y="'+y*20+'" width="16" height="16" fill="'+['#241d35','#523478','#8651ba','#b47ff4','#ebceff'][v]+'"/>').join('')
- writeFileSync('assets/calendar.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 140">'+grid+'</svg>')
-} catch(e){console.warn(e.message)}
 const toolsAlt='A growing selection of tools — Python · JavaScript · TypeScript · React · Next.js · FastAPI · Ollama · Qwen · MCP · Pydantic · PostgreSQL · Git · GitHub Actions · pytest · SQLite · HTML5'
-writeFileSync('README.md',md+'\n## Tools of My Trade\n\n!['+toolsAlt+'](assets/tools.svg)\n\n## Contribution activity\n\n**'+summary+'**\n\n![GitHub contribution calendar](assets/calendar.svg)\n\n')
-writeFileSync('index.html',read('index.html')+'<section id="stack"><small>04 / Tools of My Trade</small><img style="margin-top:18px" alt="'+toolsAlt+'" src="data:image/svg+xml;base64,'+Buffer.from(read("assets/tools.svg")).toString("base64")+'"></section><section><small>05 / CONTRIBUTION ACTIVITY</small><h2>'+summary+'</h2><img alt="Contribution calendar" src="data:image/svg+xml;base64,'+Buffer.from(read('assets/calendar.svg')).toString('base64')+'"></section>')
+writeFileSync('README.md',md+'\n## Tools of My Trade\n\n!['+toolsAlt+'](assets/tools.svg)\n')
+writeFileSync('index.html',read('index.html')+'<section id="stack"><small>04 / Tools of My Trade</small><img style="margin-top:18px" alt="'+toolsAlt+'" src="data:image/svg+xml;base64,'+Buffer.from(read("assets/tools.svg")).toString("base64")+'"></section>')
 
 const page=read('index.html').replace('<section><small>01','<section id="projects"><small>01').replace('<section><small>03 / OPEN','<section id="oss"><small>03 / OPEN')
 const features=read('features.html').replace('SPOTIFY_SNAPSHOT','data:image/svg+xml;base64,'+Buffer.from(read('assets/spotify.svg')).toString('base64')).replace('PUBLIC_COUNT',String(prs.total_count))
