@@ -2,5 +2,5 @@
 <rect width="960" height="136" rx="20" fill="#130d24"/>
 <g transform="translate(72 68)"><circle r="48" fill="#30204b" stroke="#845fbb"/><circle r="38" fill="none" stroke="#5a4380"/><circle r="30" fill="none" stroke="#5a4380"/><circle r="17" fill="#80eed9"/><circle r="5" fill="#130d24"/><g><circle cy="-38" r="4" fill="#eee0ff"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="5s" repeatCount="indefinite"/></g></g>
 <text x="148" y="36" font-size="15" letter-spacing="3" fill="#c59aff">SPOTIFY / LAST PLAYED</text>
-<text x="148" y="78" font-size="22" fill="#fff">King of Possibilities</text>
-<text x="148" y="110" font-size="18" fill="#b6a6d1">Goldie Boutilier</text></svg>
+<text x="148" y="78" font-size="22" fill="#fff">Aapena Aagena</text>
+<text x="148" y="110" font-size="18" fill="#b6a6d1">Prashanth R Vihari, Madhura Dhara Talluri</text></svg>
